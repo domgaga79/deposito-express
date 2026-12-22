@@ -55,3 +55,26 @@ Este repositório não contém o backend privado do Saldanha.
 Bacuri Digital — https://bacuridigital.com/
 
 Versão demonstrativa 20.5.
+
+
+<!-- BACURI-COPYRIGHT-BEGIN -->
+
+## Direitos autorais e licenciamento
+
+**Copyright (c) 2026 Bacuri Digital - Iuri Abreu Garcia.**
+
+Todos os direitos reservados sobre o codigo
+proprietario de titularidade de seus autores.
+
+O uso comercial do codigo proprietario depende
+de autorizacao expressa ou licenciamento.
+
+Consulte [Direitos autorais](COPYRIGHT.md).
+
+Licencas de terceiros e direitos anteriormente
+concedidos permanecem respeitados.
+
+**Contratacao e demonstracoes:**
+https://bacuridigital.com
+
+<!-- BACURI-COPYRIGHT-END -->
